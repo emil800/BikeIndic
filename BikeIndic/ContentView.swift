@@ -202,8 +202,8 @@ struct ContentView: View {
     func getIconName() -> String {
         switch controller.lastSentMode {
         case 1: return "arrow.up.circle.fill"
-        case 2: return "arrow.left.circle.fill"
-        case 3: return "arrow.right.circle.fill"
+        case 2: return "arrow.right.circle.fill"
+        case 3: return "arrow.left.circle.fill"
         default: return "power.circle.fill"
         }
     }
@@ -221,8 +221,8 @@ struct ContentView: View {
         if !controller.isConnected { return "DISCONNECTED" }
         switch controller.lastSentMode {
         case 1: return "FORWARD"
-        case 2: return "LEFT"
-        case 3: return "RIGHT"
+        case 2: return "RIGHT"
+        case 3: return "LEFT"
         default: return "SYSTEM OFF"
         }
     }
